@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="description" content="從會教到會賣：家教補教老師 0→1 線上課程經營必修課。把你的教學變成可賣、可交付、可複製的線上課程與成交系統。" />
+        <title>從會教到會賣｜0→1 線上課程經營必修課</title>
+
+        <!-- Open Graph -->
+        <meta property="og:title" content="從會教到會賣｜0→1 線上課程經營必修課" />
+        <meta property="og:description" content="家教／補教老師 0→1 線上課程經營的最短路徑：MVP、平台金流、成果定位、低耗能自媒體與自然銷售表達。" />
+        <meta property="og:type" content="website" />
+        <meta property="og:locale" content="zh_TW" />
+
+        <!-- Favicon (optional placeholder) -->
+        <link rel="icon"
+            href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b1020'/><path d='M25 65 L50 25 L75 65 Z' fill='%23ffffff'/></svg>" />
+
+        <!-- Tailwind CDN -->
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script>
+            tailwind.config = {
+                theme: {
+                    extend: {
+                        colors: {
+                            ink: "#0b1020",
+                            mist: "#f6f7fb",
+                            accent: "#1e40af",
+                            accent2: "#0ea5a4"
+                        },
+                        boxShadow: {
+                            soft: "0 10px 30px rgba(2, 6, 23, 0.08)",
+                            glow: "0 0 0 6px rgba(30, 64, 175, 0.08)"
+                        }
+                    }
+                }
+            }
+        </script>
+
+        <style>
+            /* Small enhancements beyond Tailwind */
+            html {
+                scroll-behavior: smooth;
+            }
+
+            .gradient-bg {
+                background:
+                    radial-gradient(900px 400px at 10% 10%, rgba(14, 165, 164, 0.10), transparent 60%),
+                    radial-gradient(900px 400px at 90% 20%, rgba(30, 64, 175, 0.10), transparent 60%),
+                    linear-gradient(180deg, #ffffff 0%, #f8fafc 50%, #ffffff 100%);
+            }
+
+            .glass {
+                background: rgba(255, 255, 255, 0.75);
+                backdrop-filter: blur(10px);
+            }
+
+            .focus-ring:focus-visible {
+                outline: none;
+                box-shadow: 0 0 0 3px rgba(14, 165, 164, 0.25), 0 0 0 6px rgba(30, 64, 175, 0.18);
+                border-color: rgba(14, 165, 164, 0.6);
+            }
+        </style>
+    </head>
+
+    <body class="text-slate-900 bg-white">
+
+        <!-- Top Bar -->
+        <div class="w-full bg-ink text-white">
+            <div
+                class="max-w-6xl mx-auto px-4 py-2 text-sm flex flex-col md:flex-row md:items-center md:justify-between gap-2">
+                <div class="opacity-90">家教／補教老師專屬 0→1 線上課程經營系統</div>
+                <div class="opacity-90">限量名額｜可依你的授課科目調整案例與作業模板</div>
+            </div>
+        </div>
+
+        <!-- Sticky Nav -->
+        <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-100">
+            <nav class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+                <a href="#top" class="flex items-center gap-2">
+                    <span class="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-ink text-white">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M4 19h16" stroke="white" stroke-width="1.6" stroke-linecap="round" />
+                            <path d="M6.5 16.5V7.8c0-.8.5-1.5 1.2-1.8l6.3-2.4c1.2-.5 2.5.4 2.5 1.7v9.6" stroke="white"
+                                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M6.5 12.5h11.5" stroke="white" stroke-width="1.6" stroke-linecap="round" />
+                        </svg>
+                    </span>
+                    <span class="font-semibold tracking-tight">從會教到會賣</span>
+                </a>
+                <div class="hidden md:flex items-center gap-5 text-sm">
+                    <a class="hover:text-accent" href="#problem">你會遇到的卡點</a>
+                    <a class="hover:text-accent" href="#solution">你會得到什麼</a>
+                    <a class="hover:text-accent" href="#curriculum">課程章節</a>
+                    <a class="hover:text-accent" href="#pricing">方案與價格</a>
+                    <a class="hover:text-accent" href="#faq">FAQ</a>
+                </div>
+                <a href="#pricing"
+                    class="inline-flex items-center justify-center rounded-xl bg-ink px-4 py-2 text-white text-sm shadow-soft hover:opacity-95 focus-ring">
+                    立即查看方案
+                </a>
+            </nav>
+        </header>
+
+        <!-- Hero -->
+        <main id="top" class="gradient-bg">
+            <section class="max-w-6xl mx-auto px-4 pt-14 pb-10 md:pt-20 md:pb-16">
+                <div class="grid md:grid-cols-2 gap-10 items-center">
+                    <div>
+                        <div
+                            class="inline-flex items-center gap-2 rounded-full bg-slate-900 text-white px-4 py-1.5 text-xs tracking-wide">
+                            0→1 產品化 × 低耗能成交 × 可複製交付
+                        </div>
+                        <h1 class="mt-5 text-3xl md:text-5xl font-semibold leading-tight tracking-tight">
+                            從會教到會賣：
+                            <span class="text-accent">家教補教老師 0→1 線上課程經營必修課</span>
+                        </h1>
+                        <p class="mt-5 text-base md:text-lg text-slate-700 leading-relaxed">
+                            你不缺教學能力，缺的是一條「把教學變成可賣產品」的最短路徑。
+                            這門課用成果定位、MVP 設計、平台金流與低耗能內容成交，
+                            帶你建立第一套能穩定帶詢問的線上課程系統。
+                        </p>
+
+                        <div class="mt-7 flex flex-col sm:flex-row gap-3">
+                            <a href="#pricing"
+                                class="inline-flex items-center justify-center rounded-2xl bg-accent px-6 py-3 text-white shadow-soft hover:opacity-95 focus-ring">
+                                看方案與名額
+                            </a>
+                            <a href="#curriculum"
+                                class="inline-flex items-center justify-center rounded-2xl bg-white px-6 py-3 text-ink border border-slate-200 hover:border-slate-300 shadow-soft focus-ring">
+                                先看課程架構
+                            </a>
+                        </div>
+
+                        <div class="mt-8 grid grid-cols-3 gap-3">
+                            <div class="rounded-2xl bg-white p-4 border border-slate-100 shadow-soft">
+                                <div class="text-xs text-slate-500">適合</div>
+                                <div class="mt-1 font-semibold">已有教學經驗</div>
+                            </div>
+                            <div class="rounded-2xl bg-white p-4 border border-slate-100 shadow-soft">
+                                <div class="text-xs text-slate-500">目標</div>
+                                <div class="mt-1 font-semibold">做出第一門課</div>
+                            </div>
+                            <div class="rounded-2xl bg-white p-4 border border-slate-100 shadow-soft">
+                                <div class="text-xs text-slate-500">重點</div>
+                                <div class="mt-1 font-semibold">能賣、能交付</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="relative">
+                        <div class="absolute -inset-4 rounded-[28px] bg-gradient-to-br from-slate-100 to-white blur-sm">
+                        </div>
+                        <div class="relative rounded-[28px] bg-white border border-slate-100 shadow-soft p-6 md:p-8">
+                            <div class="flex items-start justify-between gap-3">
+                                <div>
+                                    <div class="text-sm text-slate-500">課程核心成果</div>
+                                    <div class="mt-1 text-xl font-semibold">你的 0→1 成交地圖</div>
+                                </div>
+                                <span
+                                    class="inline-flex items-center rounded-full bg-slate-100 px-3 py-1 text-xs text-slate-600">可直接套用</span>
+                            </div>
+
+                            <div class="mt-6 space-y-4">
+                                <div class="rounded-2xl bg-mist p-4">
+                                    <div class="font-medium">1. 教學 → 產品化定位</div>
+                                    <div class="text-sm text-slate-600 mt-1">把你最擅長的內容對齊「家長／學生願意付錢的成果」。</div>
+                                </div>
+                                <div class="rounded-2xl bg-mist p-4">
+                                    <div class="font-medium">2. MVP → 最小可賣版本</div>
+                                    <div class="text-sm text-slate-600 mt-1">不用完美也能開賣，避免卡在無止盡備課與設備焦慮。</div>
+                                </div>
+                                <div class="rounded-2xl bg-mist p-4">
+                                    <div class="font-medium">3. 內容 → 低耗能成交</div>
+                                    <div class="text-sm text-slate-600 mt-1">建立你自己的「不爆量也能穩定詢問」內容動線。</div>
+                                </div>
+                                <div class="rounded-2xl bg-mist p-4">
+                                    <div class="font-medium">4. 交付 → 可複製服務</div>
+                                    <div class="text-sm text-slate-600 mt-1">讓學員知道怎麼做、做得到、看得到進步。</div>
+                                </div>
+                            </div>
+
+                            <div class="mt-7 rounded-2xl border border-slate-200 p-4">
+                                <div class="text-sm text-slate-500">你會帶走</div>
+                                <ul class="mt-2 text-sm text-slate-700 space-y-1.5">
+                                    <li>• 一份你的「成果型課程定位稿」</li>
+                                    <li>• 一套可開賣的 MVP 課綱與交付節奏</li>
+                                    <li>• 平台／金流／交付的最省心配置清單</li>
+                                    <li>• 低耗能內容與自然銷售話術框架</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Social Proof Strip -->
+            <section class="max-w-6xl mx-auto px-4 pb-12">
+                <div class="rounded-3xl bg-white border border-slate-100 shadow-soft p-6 md:p-8">
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div>
+                            <div class="text-sm text-slate-500">適用科目</div>
+                            <div class="mt-1 font-semibold">國小／國中／高中學科、補教與家教、才藝與技能型課程</div>
+                        </div>
+                        <div>
+                            <div class="text-sm text-slate-500">適用模式</div>
+                            <div class="mt-1 font-semibold">預錄課、直播課、混合式、小班或高單價陪跑</div>
+                        </div>
+                        <div>
+                            <div class="text-sm text-slate-500">課程理念</div>
+                            <div class="mt-1 font-semibold">用最省時間的方法，建立可長期擴張的線上教育資產</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Problem -->
+        <section id="problem" class="max-w-6xl mx-auto px-4 py-14">
+            <div class="grid lg:grid-cols-2 gap-10">
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-semibold tracking-tight">你可能很熟悉這些卡點</h2>
+                    <p class="mt-3 text-slate-700">
+                        不是你不夠努力，而是你一直用「教得更好」的方式，
+                        解決一個其實是「商業設計」的問題。
+                    </p>
+                    <div class="mt-6 space-y-3">
+                        <div class="rounded-2xl border border-slate-100 p-5">
+                            <div class="font-medium">內容很多，但不知道怎麼變成「可賣商品」</div>
+                            <div class="text-sm text-slate-600 mt-1">課綱越寫越大，越做越怕推出後沒人買。</div>
+                        </div>
+                        <div class="rounded-2xl border border-slate-100 p-5">
+                            <div class="font-medium">一直準備、一直打磨，但永遠覺得還不夠</div>
+                            <div class="text-sm text-slate-600 mt-1">設備、投影片、剪輯、講義讓你耗盡心力。</div>
+                        </div>
+                        <div class="rounded-2xl border border-slate-100 p-5">
+                            <div class="font-medium">社群有在發，但詢問不穩、成交靠運氣</div>
+                            <div class="text-sm text-slate-600 mt-1">內容沒有明確動線，觀眾看完仍不知道下一步。</div>
+                        </div>
+                        <div class="rounded-2xl border border-slate-100 p-5">
+                            <div class="font-medium">怕銷售、怕被討厭、怕自己講得太商業</div>
+                            <div class="text-sm text-slate-600 mt-1">需要一套自然、好開口且能複製的銷售表達。</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="rounded-3xl bg-ink text-white p-8 shadow-soft">
+                    <div class="text-sm text-white/70">關鍵轉念</div>
+                    <h3 class="mt-2 text-xl md:text-2xl font-semibold">你要做的不是「一門完美的課」</h3>
+                    <p class="mt-3 text-white/85 leading-relaxed">
+                        而是一個能被市場理解、能被學生完成、
+                        且能被你長期交付的「成果系統」。
+                        這門課會用一條清楚的路徑，把你的教學動能
+                        變成可複製的收入引擎。
+                    </p>
+                    <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="rounded-2xl bg-white/5 p-4 border border-white/10">
+                            <div class="text-sm text-white/70">最短路徑</div>
+                            <div class="mt-1 font-medium">先定成果 → 再做 MVP → 才談擴張</div>
+                        </div>
+                        <div class="rounded-2xl bg-white/5 p-4 border border-white/10">
+                            <div class="text-sm text-white/70">最低耗能</div>
+                            <div class="mt-1 font-medium">用模板與清單取代自我猜測</div>
+                        </div>
+                        <div class="rounded-2xl bg-white/5 p-4 border border-white/10">
+                            <div class="text-sm text-white/70">可長期</div>
+                            <div class="mt-1 font-medium">交付設計讓學員更願意留下</div>
+                        </div>
+                        <div class="rounded-2xl bg-white/5 p-4 border border-white/10">
+                            <div class="text-sm text-white/70">好成交</div>
+                            <div class="mt-1 font-medium">自然銷售表達，降低心理阻力</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solution / Outcomes -->
+        <section id="solution" class="bg-mist">
+            <div class="max-w-6xl mx-auto px-4 py-14">
+                <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+                    <div>
+                        <h2 class="text-2xl md:text-3xl font-semibold tracking-tight">這門課會把你帶到哪裡</h2>
+                        <p class="mt-3 text-slate-700">
+                            你會用同一套邏輯，做出第一門可開賣的課，
+                            並具備持續推出第二、第三門課的能力。
+                        </p>
+                    </div>
+                    <a href="#pricing"
+                        class="inline-flex items-center justify-center rounded-2xl bg-white px-5 py-2.5 border border-slate-200 hover:border-slate-300 shadow-soft text-sm focus-ring">
+                        直接看方案
+                    </a>
+                </div>
+
+                <div class="mt-8 grid md:grid-cols-3 gap-6">
+                    <div class="rounded-3xl bg-white p-6 border border-slate-100 shadow-soft">
+                        <div class="text-sm text-slate-500">成果 1</div>
+                        <div class="mt-1 text-lg font-semibold">可被市場理解的成果型定位</div>
+                        <p class="mt-2 text-sm text-slate-600">你會知道家長／學生真正願意為什麼成果付費，並把它寫進你的產品敘事。</p>
+                    </div>
+                    <div class="rounded-3xl bg-white p-6 border border-slate-100 shadow-soft">
+                        <div class="text-sm text-slate-500">成果 2</div>
+                        <div class="mt-1 text-lg font-semibold">第一門課 MVP 版本</div>
+                        <p class="mt-2 text-sm text-slate-600">包含課綱、作業／練習節奏、交付設計與收錢的基本配置。</p>
+                    </div>
+                    <div class="rounded-3xl bg-white p-6 border border-slate-100 shadow-soft">
+                        <div class="text-sm text-slate-500">成果 3</div>
+                        <div class="mt-1 text-lg font-semibold">低耗能的內容成交動線</div>
+                        <p class="mt-2 text-sm text-slate-600">不用天天爆文，也能用一套可複製的內容結構穩定帶詢問。</p>
+                    </div>
+                </div>
+
+                <div class="mt-6 grid md:grid-cols-2 gap-6">
+                    <div class="rounded-3xl bg-white p-6 border border-slate-100 shadow-soft">
+                        <div class="text-sm text-slate-500">成果 4</div>
+                        <div class="mt-1 text-lg font-semibold">平台 × 金流 × 交付最省心配置</div>
+                        <p class="mt-2 text-sm text-slate-600">你會拿到一份「該選什麼、為什麼、怎麼串」的決策清單，避免踩坑與過度投資。</p>
+                    </div>
+                    <div class="rounded-3xl bg-white p-6 border border-slate-100 shadow-soft">
+                        <div class="text-sm text-slate-500">成果 5</div>
+                        <div class="mt-1 text-lg font-semibold">自然、好開口、可複製的銷售表達</div>
+                        <p class="mt-2 text-sm text-slate-600">把「怕推銷」轉成「把價值講清楚」，讓成交變成你的一種專業延伸。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Curriculum -->
+        <section id="curriculum" class="max-w-6xl mx-auto px-4 py-14">
+            <h2 class="text-2xl md:text-3xl font-semibold tracking-tight">課程章節</h2>
+            <p class="mt-3 text-slate-700">依你的科目與模式調整作業示例，但背後的 0→1 邏輯一致。</p>
+
+            <div class="mt-8 grid lg:grid-cols-3 gap-6">
+                <!-- Chapter Cards -->
+                <article class="rounded-3xl border border-slate-100 bg-white p-6 shadow-soft">
+                    <div class="text-xs text-slate-500">模組 01</div>
+                    <h3 class="mt-1 text-lg font-semibold">0→1 地圖：把你的教學變成可賣產品</h3>
+                    <ul class="mt-3 text-sm text-slate-700 space-y-1.5">
+                        <li>• 教學資產盤點與切片</li>
+                        <li>• 成果定義與市場語言</li>
+                        <li>• 一頁式產品骨架</li>
+                    </ul>
+                </article>
+
+                <article class="rounded-3xl border border-slate-100 bg-white p-6 shadow-soft">
+                    <div class="text-xs text-slate-500">模組 02</div>
+                    <h3 class="mt-1 text-lg font-semibold">第一門課 MVP 設計：不用完美也能開始收錢</h3>
+                    <ul class="mt-3 text-sm text-slate-700 space-y-1.5">
+                        <li>• 最小可賣課綱</li>
+                        <li>• 交付節奏與學習路徑</li>
+                        <li>• 常見「備課過度」止血法</li>
+                    </ul>
+                </article>
+
+                <article class="rounded-3xl border border-slate-100 bg-white p-6 shadow-soft">
+                    <div class="text-xs text-slate-500">模組 03</div>
+                    <h3 class="mt-1 text-lg font-semibold">平台 × 金流 × 交付：用最省心方式運營</h3>
+                    <ul class="mt-3 text-sm text-slate-700 space-y-1.5">
+                        <li>• 平台選型原則</li>
+                        <li>• 平台優缺點</li>
+                        <li>• 金流使用如何提升銷售額</li>
+                    </ul>
+                </article>
+
+                <article class="rounded-3xl border border-slate-100 bg-white p-6 shadow-soft">
+                    <div class="text-xs text-slate-500">模組 04</div>
+                    <h3 class="mt-1 text-lg font-semibold">線上學科市場真相：願意付錢的成果邏輯</h3>
+                    <ul class="mt-3 text-sm text-slate-700 space-y-1.5">
+                        <li>• 家長決策心理</li>
+                        <li>• 學生可完成的承諾</li>
+                        <li>• 「成績／能力／自信」三條成果線</li>
+                    </ul>
+                </article>
+
+                <article class="rounded-3xl border border-slate-100 bg-white p-6 shadow-soft">
+                    <div class="text-xs text-slate-500">模組 05</div>
+                    <h3 class="mt-1 text-lg font-semibold">低耗能自媒體成交系統：不爆量也能穩定帶詢問</h3>
+                    <ul class="mt-3 text-sm text-slate-700 space-y-1.5">
+                        <li>• 內容角色分工（引流／信任／成交）</li>
+                        <li>• Threads／IG／短影音可套用框架</li>
+                        <li>• 私訊與表單的轉換動線</li>
+                    </ul>
+                </article>
+
+                <article class="rounded-3xl border border-slate-100 bg-white p-6 shadow-soft">
+                    <div class="text-xs text-slate-500">模組 06</div>
+                    <h3 class="mt-1 text-lg font-semibold">老師的銷售表達：自然、好開口、可複製</h3>
+                    <ul class="mt-3 text-sm text-slate-700 space-y-1.5">
+                        <li>• 以同理帶出需求</li>
+                        <li>• 方案說明的三段式敘事</li>
+                        <li>• 常見反對問題拆解</li>
+                    </ul>
+                </article>
+            </div>
+
+            <div class="mt-10 rounded-3xl bg-mist border border-slate-100 p-6 md:p-8">
+                <div class="grid md:grid-cols-2 gap-6 items-center">
+                    <div>
+                        <h3 class="text-xl font-semibold">你不需要一次做很大</h3>
+                        <p class="mt-2 text-slate-700 text-sm leading-relaxed">
+                            本課程會用「先賣再優化」的路徑，
+                            讓你把時間放在最能帶來回報的地方。
+                        </p>
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-3 sm:justify-end">
+                        <a href="#pricing"
+                            class="inline-flex items-center justify-center rounded-2xl bg-ink px-6 py-3 text-white shadow-soft hover:opacity-95 focus-ring">查看名額與價格</a>
+                        <a href="#faq"
+                            class="inline-flex items-center justify-center rounded-2xl bg-white px-6 py-3 text-ink border border-slate-200 shadow-soft hover:border-slate-300 focus-ring">常見問題</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Instructor -->
+        <section class="bg-white">
+            <div class="max-w-6xl mx-auto px-4 py-14">
+                <div class="grid lg:grid-cols-2 gap-10 items-center">
+                    <div class="rounded-3xl border border-slate-100 p-8 shadow-soft">
+                        <div class="flex items-center gap-4">
+                            <div class="h-14 w-14 rounded-2xl bg-ink text-white flex items-center justify-center">
+                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z" stroke="white" stroke-width="1.6" />
+                                    <path d="M4 20a8 8 0 0 1 16 0" stroke="white" stroke-width="1.6"
+                                        stroke-linecap="round" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="text-sm text-slate-500">講師</div>
+                                <div class="text-xl font-semibold">潔西卡 Jessica</div>
+                            </div>
+                        </div>
+                        <ul class="mt-5 text-sm text-slate-700 space-y-2">
+                            <li>• 線上教育創業者，長期深耕國中數理與教師轉型賽道</li>
+                            <li>• 擅長用「成果導向＋低耗能內容」建立可複製的成交系統</li>
+                            <li>• 協助多位有教學實力的老師，把經驗轉成可擴張的線上產品</li>
+                        </ul>
+                        <div class="mt-6 rounded-2xl bg-mist p-4">
+                            <div class="text-xs text-slate-500">教學風格</div>
+                            <div class="mt-1 font-medium">清楚、可落地、一步一步帶你做出成果</div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2 class="text-2xl md:text-3xl font-semibold tracking-tight">你會被陪著走完第一段路</h2>
+                        <p class="mt-3 text-slate-700 leading-relaxed">
+                            這不是只講理論的行銷課。
+                            你會用你的科目、你的受眾、你的既有素材，
+                            產出一個能上線、能收錢、能交付的 MVP。
+                        </p>
+                        <div class="mt-6 grid sm:grid-cols-2 gap-4">
+                            <div class="rounded-2xl border border-slate-100 p-5">
+                                <div class="font-medium">模板與清單</div>
+                                <div class="text-sm text-slate-600 mt-1">降低試錯成本，讓你用對的順序前進。</div>
+                            </div>
+                            <div class="rounded-2xl border border-slate-100 p-5">
+                                <div class="font-medium">成果檢核點</div>
+                                <div class="text-sm text-slate-600 mt-1">每個模組都有可交付的產出物。</div>
+                            </div>
+                            <div class="rounded-2xl border border-slate-100 p-5">
+                                <div class="font-medium">可擴張思路</div>
+                                <div class="text-sm text-slate-600 mt-1">第一門課做對，後面變成系統化複製。</div>
+                            </div>
+                            <div class="rounded-2xl border border-slate-100 p-5">
+                                <div class="font-medium">自然成交</div>
+                                <div class="text-sm text-slate-600 mt-1">把銷售表達變成你的專業溝通。</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials (Placeholders) -->
+        <section class="bg-mist">
+            <div class="max-w-6xl mx-auto px-4 py-14">
+                <h2 class="text-2xl md:text-3xl font-semibold tracking-tight">學員回饋（可替換成你的真實案例）</h2>
+                <p class="mt-3 text-slate-700 text-sm">此區為版型示範，你可改成截圖、數據或短訪談。</p>
+                <div class="mt-8 grid md:grid-cols-3 gap-6">
+                    <figure class="rounded-3xl bg-white p-6 border border-slate-100 shadow-soft">
+                        <blockquote class="text-sm text-slate-700 leading-relaxed">
+                            「我原本以為要先做出超完整的課才能賣，
+                            但 MVP 的思路讓我在兩週內就把第一版課綱與成交敘事寫完。」
+                        </blockquote>
+                        <figcaption class="mt-4 text-xs text-slate-500">高中國文老師</figcaption>
+                    </figure>
+                    <figure class="rounded-3xl bg-white p-6 border border-slate-100 shadow-soft">
+                        <blockquote class="text-sm text-slate-700 leading-relaxed">
+                            「低耗能內容框架讓我不用每天焦慮要發什麼，
+                            反而更穩定帶到詢問，成交也自然很多。」
+                        </blockquote>
+                        <figcaption class="mt-4 text-xs text-slate-500">國中英文老師</figcaption>
+                    </figure>
+                    <figure class="rounded-3xl bg-white p-6 border border-slate-100 shadow-soft">
+                        <blockquote class="text-sm text-slate-700 leading-relaxed">
+                            「平台與交付清單超省時間，
+                            我知道該先做哪些最小必要設定，不再亂花錢買工具。」
+                        </blockquote>
+                        <figcaption class="mt-4 text-xs text-slate-500">補教數學老師</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing -->
+        <section id="pricing" class="max-w-6xl mx-auto px-4 py-16">
+            <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-semibold tracking-tight">方案與價格</h2>
+                    <p class="mt-3 text-slate-700">
+                        用「最短路徑 與 最小試錯成本」踏出線上教育的第一步
+
+                    </p>
+                </div>
+                <div class="text-sm text-slate-500">示範幣別：NT$</div>
+            </div>
+
+            <!-- 方案與價格：單一方案版本 -->
+
+        </div>
+    </div>
+</div>
+<div class="mt-10 grid lg:grid-cols-3 gap-6 items-start">
+    <!-- 左：價格＋按鈕 -->
+    <div class="rounded-3xl border border-slate-100 bg-white p-7 shadow-soft flex flex-col">
+        <div class="text-xs text-slate-500">不要再猶豫</div>
+        <div class="mt-1 text-xl font-semibold">從會教到會賣： 家教補教老師 0→1 線上課程經營必修課</div>
+
+        <div class="mt-4 flex items-end gap-2">
+            <div class="text-3xl font-semibold">3,299</div>
+            <div class="text-sm text-slate-500">/ 可永久觀看</div>
+        </div>
+
+        <ul class="mt-6 text-sm text-slate-700 space-y-2">
+            <li>• 6 大模組完整預錄課</li>
+            <li>• 0→1 產品化與 M V P 模板</li>
+            <li>• 平台／金流／交付清單</li>
+            <li>• 低耗能內容框架</li>
+        </ul>
+
+        <div class="mt-auto pt-6">
+            <!-- 換成你的學習平台付款網址 -->
+            <a href="https://你的學習平台網址.com/course/xxx" target="_blank" rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center rounded-2xl bg-slate-900 px-5 py-3 text-white text-sm hover:opacity-95 focus-ring">
+                加入自學版
+            </a>
+            <div class="mt-2 text-xs text-slate-500">此按鈕可報名課程</div>
+        </div>
+    </div>
+
+    <!-- 中：本課程能得到的項目 -->
+    <div class="rounded-3xl bg-mist border border-slate-100 p-6 flex flex-col">
+        <div class="text-xs text-slate-500">這堂課你會帶走</div>
+        <h3 class="mt-1 text-lg font-semibold">從「會教」到「有系統地賣得出去」</h3>
+
+        <ul class="mt-4 text-sm text-slate-700 space-y-2">
+            <li>• 一份量身訂做的成果型課程定位稿</li>
+            <li>• 第一門可開賣的 MVP 課綱與交付節奏</li>
+            <li>• 適合你目前階段的平台／金流配置建議</li>
+            <li>• 低耗能自媒體內容結構與示範文案</li>
+            <li>• 一套自然好開口、可複製的銷售話術框架</li>
+        </ul>
+
+        <div class="mt-auto pt-4 text-xs text-slate-500">
+            右側優惠倒數結束後，可依你設定調整為原價或下一梯次價格。
+        </div>
+    </div>
+
+    <!-- 右：原價＋優惠倒數計時 -->
+    <div class="rounded-3xl bg-slate-900 text-white p-6 flex flex-col justify-between shadow-soft">
+        <div>
+            <div class="text-xs text-white/70">限時優惠</div>
+            <h3 class="mt-1 text-lg font-semibold">早鳥價倒數中</h3>
+
+            <div class="mt-4 text-sm text-white/80">
+                <div class="line-through">原價：NT$ 5,980</div>
+                <div class="mt-1 text-xl font-semibold text-white">
+                    現在只要：NT$ 3,299
+                </div>
+                <div class="mt-1 text-xs text-white/70">
+                    （本梯次截止前報名即可享有）
+                </div>
+            </div>
+
+            <div class="mt-6 text-xs text-white/70">優惠倒數：</div>
+            <div id="discount-countdown" class="mt-2 text-2xl font-mono tracking-tight">
+                00 天 00:00:00
+            </div>
+        </div>
+
+        <div class="mt-6 text-xs text-white/60">
+            倒數結束後，你可以改成顯示「本梯次優惠已截止」或更新下一梯次時間。
+        </div>
+    </div>
+</div>
+
+
+                
+                    </div>
+                </div>
+
+                
+                   
+                    
+                </div>
+            </div>
+
+            <div class="mt-10 rounded-3xl bg-ink text-white p-8 shadow-soft">
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div>
+                        <div class="text-sm text-white/70">退款</div>
+                        <div class="mt-1 font-semibold">付費後，課程開通即無法退費</div>
+                        
+                    </div>
+                    <div>
+                        <div class="text-sm text-white/70">開課形式</div>
+                        <div class="mt-1 font-semibold">預錄課程 + 課程簡報電子檔 + 私人社群提問</div>
+                    </div>
+                    <div>
+                        <div class="text-sm text-white/70">適合誰</div>
+                        <div class="mt-1 font-semibold">想把教學經驗做成長期資產的家教或補教老師</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="bg-mist">
+            <div class="max-w-6xl mx-auto px-4 py-14">
+                <h2 class="text-2xl md:text-3xl font-semibold tracking-tight">常見問題</h2>
+                <div class="mt-8 grid lg:grid-cols-2 gap-6">
+
+                    <!-- Accordion Item -->
+                    <details class="group rounded-2xl bg-white border border-slate-100 p-5 shadow-soft">
+                        <summary class="cursor-pointer list-none flex items-center justify-between gap-4">
+                            <span class="font-medium">我還沒有很大的社群，也能做嗎？</span>
+                            <span class="transition group-open:rotate-45 text-slate-400">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.6"
+                                        stroke-linecap="round" />
+                                </svg>
+                            </span>
+                        </summary>
+                        <div class="mt-3 text-sm text-slate-600 leading-relaxed">
+                            可以。這門課重點是先把成果與產品結構做對，
+                            再用低耗能內容建立穩定詢問，而不是要你先追求爆量流量。
+                        </div>
+                    </details>
+
+                    <details class="group rounded-2xl bg-white border border-slate-100 p-5 shadow-soft">
+                        <summary class="cursor-pointer list-none flex items-center justify-between gap-4">
+                            <span class="font-medium">我很怕銷售，會不會不適合？</span>
+                            <span class="transition group-open:rotate-45 text-slate-400">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.6"
+                                        stroke-linecap="round" />
+                                </svg>
+                            </span>
+                        </summary>
+                        <div class="mt-3 text-sm text-slate-600 leading-relaxed">
+                            這門課會教你用「把價值講清楚」的方式成交。
+                            你會有一套可照著說的框架，把銷售壓力變成專業溝通。
+                        </div>
+                    </details>
+
+                    <details class="group rounded-2xl bg-white border border-slate-100 p-5 shadow-soft">
+                        <summary class="cursor-pointer list-none flex items-center justify-between gap-4">
+                            <span class="font-medium">我教的不是學科，也能套用嗎？</span>
+                            <span class="transition group-open:rotate-45 text-slate-400">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.6"
+                                        stroke-linecap="round" />
+                                </svg>
+                            </span>
+                        </summary>
+                        <div class="mt-3 text-sm text-slate-600 leading-relaxed">
+                            可以。核心是「成果型定位 → MVP → 交付設計 → 內容成交」。
+                            只要你能清楚描述學員完成後的改變，就能套用這套方法。
+                        </div>
+                    </details>
+
+                    <details class="group rounded-2xl bg-white border border-slate-100 p-5 shadow-soft">
+                        <summary class="cursor-pointer list-none flex items-center justify-between gap-4">
+                            <span class="font-medium">需要很會剪片或很懂工具嗎？</span>
+                            <span class="transition group-open:rotate-45 text-slate-400">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.6"
+                                        stroke-linecap="round" />
+                                </svg>
+                            </span>
+                        </summary>
+                        <div class="mt-3 text-sm text-slate-600 leading-relaxed">
+                            不需要。你會先學會「先能賣，再精緻」。
+                            工具只要做到最低可用標準，避免把時間花在不影響成交的細節。
+                        </div>
+                    </details>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="max-w-6xl mx-auto px-4 py-16">
+            <div class="rounded-[32px] bg-ink text-white p-10 md:p-14 shadow-soft">
+                <div class="grid lg:grid-cols-2 gap-10 items-center">
+                    <div>
+                        <h2 class="text-2xl md:text-3xl font-semibold tracking-tight">把你會教的，變成你能長期擁有的教育資產</h2>
+                        <p class="mt-4 text-white/85 leading-relaxed">
+                            你不需要等到「準備好」。
+                            你只需要一條對的路徑，
+                            以及一個能讓你在最短時間做出成果的系統。
+                        </p>
+                    </div>
+                    <div class="bg-white/5 rounded-3xl p-6 border border-white/10">
+                        <div class="text-sm text-white/70">立即行動（示範）</div>
+                        <ul class="mt-3 text-sm text-white/85 space-y-1.5">
+                            <li>• 下載課綱與成果定位清單</li>
+                            <li>• 加入早鳥／候補名單</li>
+                            <li>• 預約 15 分鐘快速評估</li>
+                        </ul>
+                        <div class="mt-5 flex flex-col sm:flex-row gap-3">
+                            <a href="#"
+                                class="inline-flex items-center justify-center rounded-2xl bg-white px-6 py-3 text-ink text-sm shadow-soft hover:opacity-95 focus-ring">領取免費清單</a>
+                            <a href="#"
+                                class="inline-flex items-center justify-center rounded-2xl bg-accent2 px-6 py-3 text-white text-sm shadow-soft hover:opacity-95 focus-ring">加入候補名單</a>
+                        </div>
+                        <div class="mt-2 text-xs text-white/60">按鈕連結可替換為你的表單、LINE、Email 或 Skool</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="border-t border-slate-100">
+            <div class="max-w-6xl mx-auto px-4 py-10">
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div>
+                        <div class="font-semibold">從會教到會賣</div>
+                        <div class="text-sm text-slate-600 mt-2">家教／補教老師 0→1 線上課程經營必修課</div>
+                    </div>
+                    <div class="text-sm text-slate-600">
+                        <div class="font-medium text-slate-800">聯絡方式（示範）</div>
+                        <div class="mt-2">Email：support@jessicateachmath.net</div>
+                        <div>LINE：@588losmy</div>
+                    </div>
+                    <div class="text-sm text-slate-600">
+                        <div class="font-medium text-slate-800">法律條款（示範）</div>
+                        <div class="mt-2">服務條款｜隱私政策｜退費政策</div>
+                    </div>
+                </div>
+                <div class="mt-8 text-xs text-slate-400">© <span id="year"></span> Your Brand. All rights reserved.
+                </div>
+            </div>
+        </footer>
+
+        <!-- Mobile Sticky CTA -->
+        <div class="md:hidden fixed bottom-0 left-0 right-0 z-50 border-t border-slate-200 bg-white glass">
+            <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+                <div class="text-xs">
+                    <div class="text-slate-500">0→1 必修課</div>
+                    <div class="font-semibold">把教學變成可賣成果</div>
+                </div>
+                <a href="#pricing"
+                    class="inline-flex items-center justify-center rounded-xl bg-ink px-4 py-2 text-white text-xs shadow-soft focus-ring">查看方案</a>
+            </div>
+        </div>
+        <script>
+                (function () {
+                    // TODO：把這裡改成你優惠截止的日期時間（台灣時間）
+                    // 格式範例：2025-12-31T23:59:59+08:00
+                    const target = new Date('2025-12-31T23:59:59+08:00');
+
+                    const el = document.getElementById('discount-countdown');
+                    if (!el) return;
+
+                    function updateCountdown() {
+                        const now = new Date();
+                        let diff = target - now;
+
+                        if (diff <= 0) {
+                            el.textContent = '本梯次優惠已結束';
+                            return;
+                        }
+
+                        const totalSeconds = Math.floor(diff / 1000);
+                        const days = Math.floor(totalSeconds / 86400);
+                        const hours = Math.floor((totalSeconds % 86400) / 3600);
+                        const minutes = Math.floor((totalSeconds % 3600) / 60);
+                        const seconds = totalSeconds % 60;
+
+                        el.textContent =
+                            days.toString().padStart(2, '0') + ' 天 ' +
+                            hours.toString().padStart(2, '0') + ':' +
+                            minutes.toString().padStart(2, '0') + ':' +
+                            seconds.toString().padStart(2, '0');
+                    }
+
+                    updateCountdown();
+                    setInterval(updateCountdown, 1000);
+                })();
+        </script>
+
+
+        <script>
+            // Footer year
+            document.getElementById("year").textContent = new Date().getFullYear();
+
+            // Optional: highlight current nav item on scroll (lightweight)
+            const sections = ["problem", "solution", "curriculum", "pricing", "faq"].map(id => document.getElementById(id));
+            const navLinks = Array.from(document.querySelectorAll('header a[href^="#"]'));
+
+            function onScroll() {
+                const y = window.scrollY + 120;
+                let current = null;
+                for (const s of sections) {
+                    if (!s) continue;
+                    if (y >= s.offsetTop) current = s.id;
+                }
+                navLinks.forEach(a => {
+                    const href = a.getAttribute("href");
+                    if (!href || !href.startsWith("#")) return;
+                    const id = href.slice(1);
+                    if (id && id === current) {
+                        a.classList.add("text-accent");
+                    } else {
+                        a.classList.remove("text-accent");
+                    }
+                });
+            }
+            window.addEventListener("scroll", onScroll, { passive: true });
+            onScroll();
+        </script>
+    </body>
+
+</html>
